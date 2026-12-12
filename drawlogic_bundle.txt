@@ -2591,7 +2591,7 @@ the examples and look at them.
 **`--host` has no authentication.** Binding beyond loopback is documented as
 "tunnel instead", but nothing stops it being used on a shared machine.
 <<<<<<<<<< DLBUNDLE END path=DOCUMENTATION.md >>>>>>>>>>
-<<<<<<<<<< DLBUNDLE BEGIN path=GEN2-BRIEF.md lines=157 sha256=457e4e2d18b074560305c45039b6f77cafc459e128ae6e7c47f46faa3bf152d2 >>>>>>>>>>
+<<<<<<<<<< DLBUNDLE BEGIN path=GEN2-BRIEF.md lines=158 sha256=97efe2330b4f0208e515d93e23e388226b1be75c25a835c016aec80937fcdb59 >>>>>>>>>>
 # drawlogic gen 2 -- brief
 
 Written at the close of drawlogic gen 1, for the first session of gen 2,
@@ -2601,7 +2601,8 @@ the gen 1 conversation, not summarise all of it. The gen 1 repository
 the detailed work log, `DOCUMENTATION.md` the full user reference, and
 `findings1-3.md` three outside reviews with what was done about each.
 
-Gen 1 ends at commit `086b858` on `main`.
+Gen 1 ends on `main` with the commit that added this brief (`e8b6139`) and
+the one after it, which only corrected this line.
 
 ## What gen 1 is
 

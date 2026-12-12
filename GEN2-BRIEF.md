@@ -7,7 +7,8 @@ the gen 1 conversation, not summarise all of it. The gen 1 repository
 the detailed work log, `DOCUMENTATION.md` the full user reference, and
 `findings1-3.md` three outside reviews with what was done about each.
 
-Gen 1 ends at commit `086b858` on `main`.
+Gen 1 ends on `main` with the commit that added this brief (`e8b6139`) and
+the one after it, which only corrected this line.
 
 ## What gen 1 is
 
